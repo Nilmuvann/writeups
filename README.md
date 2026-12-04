@@ -1,2 +1,3 @@
 # writeups
-- [Who's Home?] AoC 1.12.2026 (tryhackme/AoC2026/WhosHome.md)
+## TryHackMe – Advent of Cyber 2026
+- [Who's Home?](tryhackme/AoC2026/WhosHome.md) – Windows event logs, rogue account
