@@ -2,4 +2,4 @@
 ## TryHackMe – Advent of Cyber 2026
 - [Who's Home?](tryhackme/AoC2026/WhosHome.md) – Windows event logs, rogue account
 - [Key Under the Mat](tryhackme/AoC2026/KeyUndertheMat.md) - Passwords
-- [Passwords Gone Phishing](tryhackme/AoC2026/PasswordsGonePhishing.md) - Phishing, social engineering
+- [Passwords Gone Phishing](tryhackme/AoC2026/GonePhishing.md) - Phishing, social engineering
