@@ -9,3 +9,4 @@
 7. [Home (Page) Alone](tryhackme/AoC2026/HomePageAlone.md) - Intro HTML, CSS, JS, http/https, status codes
 8. [Behind Every Door](tryhackme/AoC2026/BehindEveryDoor.md) - Brute forcing, Gobuster
 9. [Next Door Neighbour](tryhackme/AoC2026/NextDoorNeighbour.md) - IDOR
+10. [Let Myself In](tryhackme/AoC2026/LetMyselfIn.md) - SQL Injection
