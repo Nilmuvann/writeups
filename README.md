@@ -8,3 +8,4 @@
 6. [/hLLM Alone](tryhackme/AoC2026/hLLMAlone.md) - Intro room on large language models
 7. [/Home (Page) Alone](tryhackme/AoC2026/HomePageAlone.md) - Intro HTML, CSS, JS, http/https, status codes
 8. [/Behind Every Door](tryhackme/AoC2026/BehindEveryDoor.md) - Brute forcing, Gobuster
+9. [/Next Door Neighbour](tryhackme/AoC2026/NextDoorNeighbour.md) - IDOR
