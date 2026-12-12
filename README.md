@@ -4,3 +4,4 @@
 - [Key Under the Mat](tryhackme/AoC2026/KeyUndertheMat.md) - Passwords
 - [Passwords Gone Phishing](tryhackme/AoC2026/GonePhishing.md) - Phishing, social engineering
 - [/home Alone](tryhackme/AoC2026/HomeAlone.md) - Linux commands
+- [/House Open](tryhackme/AoC2026/HouseOpen.md) - OSINT basics
