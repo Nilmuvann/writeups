@@ -10,3 +10,4 @@
 8. [Behind Every Door](tryhackme/AoC2026/BehindEveryDoor.md) - Brute forcing, Gobuster
 9. [Next Door Neighbour](tryhackme/AoC2026/NextDoorNeighbour.md) - IDOR
 10. [Let Myself In](tryhackme/AoC2026/LetMyselfIn.md) - SQL Injection
+11. [Say the Magic Words](tryhackme/AoC2026/SaytheMagicWords.md) - Prompt Injection
